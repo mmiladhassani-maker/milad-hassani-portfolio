@@ -2,7 +2,7 @@ import { NextResponse } from "next/server"
 import fs from "fs"
 import path from "path"
 
-const DATA_DIR = path.join(process.cwd(), "data")
+const DATA_DIR = process.env.VERCEL ? path.join("/tmp", "data") : path.join(process.cwd(), "data")
 const FILE = path.join(DATA_DIR, "messages.json")
 
 export async function GET() {

@@ -2,7 +2,8 @@ import { NextRequest, NextResponse } from "next/server"
 import fs from "fs"
 import path from "path"
 
-const DATA_DIR = path.join(process.cwd(), "data")
+const DATA_DIR = process.env.VERCEL ? path.join("/tmp", "data") : path.join(process.cwd(), "data")
+const SOURCE_FILE = path.join(process.cwd(), "data", "projects.json")
 const FILE = path.join(DATA_DIR, "projects.json")
 
 type Project = {
@@ -16,6 +17,10 @@ type Project = {
 }
 
 function readProjects(): Project[] {
+  if (!fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true })
+  if (!fs.existsSync(FILE) && fs.existsSync(SOURCE_FILE)) {
+    fs.copyFileSync(SOURCE_FILE, FILE)
+  }
   if (!fs.existsSync(FILE)) return []
   return JSON.parse(fs.readFileSync(FILE, "utf-8"))
 }

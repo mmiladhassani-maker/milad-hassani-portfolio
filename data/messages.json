@@ -4,5 +4,11 @@
     "email": "m.miladhassani@gmail.com",
     "message": "ypooonlfnslnfjsanfjsadn\nfkjsnfjkfjkdjfjijdajieinnla;dnjnfjndcjndcjndfwejwecjwncndnjnadjn ",
     "timestamp": "2026-05-24T08:57:32.095Z"
+  },
+  {
+    "name": "Test User",
+    "email": "test@example.com",
+    "message": "Testing Telegram notification from the portfolio contact form!",
+    "timestamp": "2026-05-24T10:39:57.311Z"
   }
 ]
