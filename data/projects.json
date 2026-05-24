@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Luxe Commerce",
+    "description": "A premium e-commerce platform built with Next.js and Stripe integration. Features seamless checkout, real-time inventory, and a stunning UI.",
+    "image": "https://picsum.photos/seed/luxecommerce/800/600",
+    "tags": ["Next.js", "Stripe", "Tailwind"],
+    "link": "#",
+    "github": "#"
+  },
+  {
+    "id": 2,
+    "title": "Flow Dashboard",
+    "description": "Analytics dashboard for SaaS businesses with real-time data visualization, user management, and automated reporting.",
+    "image": "https://picsum.photos/seed/flowdash/800/600",
+    "tags": ["React", "TypeScript", "D3.js"],
+    "link": "#",
+    "github": "#"
+  },
+  {
+    "id": 3,
+    "title": "Vertex Agency",
+    "description": "Brand website for a creative agency featuring immersive scroll animations, 3D elements, and a dynamic portfolio showcase.",
+    "image": "https://picsum.photos/seed/vertex/800/600",
+    "tags": ["Next.js", "Three.js", "Framer"],
+    "link": "#",
+    "github": "#"
+  },
+  {
+    "id": 4,
+    "title": "Nova AI",
+    "description": "AI-powered content assistant with natural language processing, smart suggestions, and multi-language support.",
+    "image": "https://picsum.photos/seed/novaai/800/600",
+    "tags": ["Python", "React", "OpenAI"],
+    "link": "#",
+    "github": "#"
+  }
+]
